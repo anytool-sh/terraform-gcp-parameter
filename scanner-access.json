@@ -1,0 +1,15 @@
+{
+  "scannerRoles": [
+    "roles/browser",
+    "roles/cloudasset.viewer",
+    "roles/compute.viewer",
+    "roles/cloudsql.viewer"
+  ],
+  "hostProjectApis": [
+    "iam.googleapis.com",
+    "iamcredentials.googleapis.com",
+    "sts.googleapis.com",
+    "cloudresourcemanager.googleapis.com",
+    "cloudasset.googleapis.com"
+  ]
+}
