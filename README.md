@@ -16,7 +16,7 @@ Copy the values from the Parameter connect page.
 
 ```hcl
 module "parameter" {
-  source = "github.com/anytool-sh/terraform-gcp-parameter?ref=fac3617513306544109682d27213f14208cd4c2b" # v1.0.0
+  source = "github.com/anytool-sh/terraform-google-parameter?ref=fac3617513306544109682d27213f14208cd4c2b" # v1.0.0
 
   connection_id = "g0123456789abcdef01234567"
   issuer_url    = "https://app.parameter.ai/api/gcp-identity"
