@@ -13,7 +13,7 @@ You need Organization Administrator (or Project Creator plus Organization IAM Ad
 Paste the command from the Parameter connect page into the terminal below. It looks like this:
 
 ```bash
-PARAMETER_CONNECTION_ID=g... PARAMETER_ISSUER_URL=https://... PARAMETER_SETUP_TOKEN=v1... PARAMETER_WORKSPACE_LABEL=w... bash ~/cloudshell_open/terraform-gcp-parameter/cloud-shell/setup.sh
+PARAMETER_CONNECTION_ID=g... PARAMETER_ISSUER_URL=https://... PARAMETER_SETUP_TOKEN=v1... PARAMETER_WORKSPACE_LABEL=w... bash ~/cloudshell_open/terraform-google-parameter/cloud-shell/setup.sh
 ```
 
 The script lists the orgs you can see. Pick one or more. If you have no org, it lists your projects instead and creates Parameter's project without a parent.
